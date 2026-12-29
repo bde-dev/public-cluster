@@ -9,8 +9,6 @@ This repository contains everything that runs on the public cluster: the Kuberne
 | `apps/commafeed` | RSS reader |
 | `apps/linkding` | Bookmark manager |
 | `apps/mealie` | Recipe manager |
-| `apps/social-to-mealie` | Recipe import from social media into Mealie |
-| `apps/wallabag` | Read-later service |
 
 Each directory is a self-contained Kustomize base.
 
