@@ -1,6 +1,6 @@
 [tools]
 helm = "4.3.1"
-k9s = "0.51.0"
+k9s = "0.60.0"
 kubectl = "1.37.2"
 
 [settings]
